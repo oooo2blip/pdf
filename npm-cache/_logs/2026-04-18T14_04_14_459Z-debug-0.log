@@ -1,0 +1,107 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\lxy\Desktop\work\pdf\pdf\.npmrc
+5 silly config load:file:C:\Users\lxy\.npmrc
+6 silly config load:file:C:\Users\lxy\Desktop\work\pdf\pdf\etc\npmrc
+7 verbose title npm rebuild canvas@2.11.2
+8 verbose argv "rebuild" "canvas@2.11.2"
+9 verbose logfile logs-max:10 dir:C:\Users\lxy\Desktop\work\pdf\pdf\npm-cache\_logs\2026-04-18T14_04_14_459Z-
+10 verbose logfile C:\Users\lxy\Desktop\work\pdf\pdf\npm-cache\_logs\2026-04-18T14_04_14_459Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly logfile done cleaning log files
+14 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+15 info run canvas@2.11.2 install node_modules/canvas node-pre-gyp install --fallback-to-build --update-binary
+16 info run canvas@2.11.2 install { code: 1, signal: null }
+17 verbose stack Error: command failed
+17 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:22:22)
+17 verbose stack     at spawnWithShell (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:124:10)
+17 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:12:12)
+17 verbose stack     at runScriptPkg (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script-pkg.js:77:13)
+17 verbose stack     at runScript (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script.js:9:12)
+17 verbose stack     at C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\rebuild.js:329:17
+17 verbose stack     at run (C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:67:22)
+17 verbose stack     at C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:84:9
+17 verbose stack     at new Promise (<anonymous>)
+17 verbose stack     at callLimit (C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:35:69)
+18 verbose pkgid canvas@2.11.2
+19 error code 1
+20 error path C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\canvas
+21 error command failed
+22 error command C:\WINDOWS\system32\cmd.exe /d /s /c node-pre-gyp install --fallback-to-build --update-binary
+23 error Failed to execute 'C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\node_modules\node-gyp\bin\node-gyp.js configure --fallback-to-build --update-binary --module=C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\canvas\build\Release\canvas.node --module_name=canvas --module_path=C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\canvas\build\Release --napi_version=10 --node_abi_napi=napi --napi_build_version=0 --node_napi_label=electron-v28.3' (1)
+24 error node-pre-gyp info it worked if it ends with ok
+24 error node-pre-gyp info using node-pre-gyp@1.0.11
+24 error node-pre-gyp info using node@22.14.0 | win32 | x64
+24 error node-pre-gyp http GET https://github.com/Automattic/node-canvas/releases/download/v2.11.2/canvas-v2.11.2-electron-v28.3-win32-unknown-x64.tar.gz
+24 error node-pre-gyp ERR! install response status 404 Not Found on https://github.com/Automattic/node-canvas/releases/download/v2.11.2/canvas-v2.11.2-electron-v28.3-win32-unknown-x64.tar.gz 
+24 error node-pre-gyp WARN Pre-built binaries not installable for canvas@2.11.2 and electron@28.3.3 (electron-v28.3 ABI, unknown) (falling back to source compile with node-gyp) 
+24 error node-pre-gyp WARN Hit error response status 404 Not Found on https://github.com/Automattic/node-canvas/releases/download/v2.11.2/canvas-v2.11.2-electron-v28.3-win32-unknown-x64.tar.gz 
+24 error gyp info it worked if it ends with ok
+24 error gyp info using node-gyp@11.0.0
+24 error gyp info using node@22.14.0 | win32 | x64
+24 error gyp info ok 
+24 error gyp info it worked if it ends with ok
+24 error gyp info using node-gyp@11.0.0
+24 error gyp info using node@22.14.0 | win32 | x64
+24 error gyp info find Python using Python version 3.13.3 found at "C:\Users\lxy\AppData\Local\Programs\Python\Python313\python.exe"
+24 error gyp ERR! find VS 
+24 error gyp ERR! find VS msvs_version not set from command line or npm config
+24 error gyp ERR! find VS VCINSTALLDIR not set, not running in VS Command Prompt
+24 error gyp ERR! find VS could not use PowerShell to find Visual Studio 2017 or newer, try re-running with '--loglevel silly' for more details.
+24 error gyp ERR! find VS 
+24 error gyp ERR! find VS Failure details: undefined
+24 error gyp ERR! find VS could not use PowerShell to find Visual Studio 2017 or newer, try re-running with '--loglevel silly' for more details.
+24 error gyp ERR! find VS 
+24 error gyp ERR! find VS Failure details: undefined
+24 error gyp ERR! find VS not looking for VS2017 as it is only supported up to Node.js 21
+24 error gyp ERR! find VS not looking for VS2017 as it is only supported up to Node.js 21
+24 error gyp ERR! find VS not looking for VS2017 as it is only supported up to Node.js 21
+24 error gyp ERR! find VS not looking for VS2015 as it is only supported up to Node.js 18
+24 error gyp ERR! find VS not looking for VS2013 as it is only supported up to Node.js 8
+24 error gyp ERR! find VS 
+24 error gyp ERR! find VS **************************************************************
+24 error gyp ERR! find VS You need to install the latest version of Visual Studio
+24 error gyp ERR! find VS including the "Desktop development with C++" workload.
+24 error gyp ERR! find VS For more information consult the documentation at:
+24 error gyp ERR! find VS https://github.com/nodejs/node-gyp#on-windows
+24 error gyp ERR! find VS **************************************************************
+24 error gyp ERR! find VS 
+24 error gyp ERR! configure error 
+24 error gyp ERR! stack Error: Could not find any Visual Studio installation to use
+24 error gyp ERR! stack at VisualStudioFinder.fail (C:\Program Files\nodejs\node_modules\npm\node_modules\node-gyp\lib\find-visualstudio.js:118:11)
+24 error gyp ERR! stack at VisualStudioFinder.findVisualStudio (C:\Program Files\nodejs\node_modules\npm\node_modules\node-gyp\lib\find-visualstudio.js:74:17)
+24 error gyp ERR! stack at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+24 error gyp ERR! stack at async createBuildDir (C:\Program Files\nodejs\node_modules\npm\node_modules\node-gyp\lib\configure.js:112:18)
+24 error gyp ERR! stack at async run (C:\Program Files\nodejs\node_modules\npm\node_modules\node-gyp\bin\node-gyp.js:81:18)
+24 error gyp ERR! System Windows_NT 10.0.26200
+24 error gyp ERR! command "C:\\Program Files\\nodejs\\node.exe" "C:\\Program Files\\nodejs\\node_modules\\npm\\node_modules\\node-gyp\\bin\\node-gyp.js" "configure" "--fallback-to-build" "--update-binary" "--module=C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\canvas\\build\\Release\\canvas.node" "--module_name=canvas" "--module_path=C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\canvas\\build\\Release" "--napi_version=10" "--node_abi_napi=napi" "--napi_build_version=0" "--node_napi_label=electron-v28.3"
+24 error gyp ERR! cwd C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\canvas
+24 error gyp ERR! node -v v22.14.0
+24 error gyp ERR! node-gyp -v v11.0.0
+24 error gyp ERR! not ok 
+24 error node-pre-gyp ERR! build error 
+24 error node-pre-gyp ERR! stack Error: Failed to execute 'C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\node_modules\node-gyp\bin\node-gyp.js configure --fallback-to-build --update-binary --module=C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\canvas\build\Release\canvas.node --module_name=canvas --module_path=C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\canvas\build\Release --napi_version=10 --node_abi_napi=napi --napi_build_version=0 --node_napi_label=electron-v28.3' (1)
+24 error node-pre-gyp ERR! stack     at ChildProcess.<anonymous> (C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@mapbox\node-pre-gyp\lib\util\compile.js:89:23)
+24 error node-pre-gyp ERR! stack     at ChildProcess.emit (node:events:518:28)
+24 error node-pre-gyp ERR! stack     at maybeClose (node:internal/child_process:1101:16)
+24 error node-pre-gyp ERR! stack     at ChildProcess._handle.onexit (node:internal/child_process:304:5)
+24 error node-pre-gyp ERR! System Windows_NT 10.0.26200
+24 error node-pre-gyp ERR! command "C:\\Program Files\\nodejs\\node.exe" "C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@mapbox\\node-pre-gyp\\bin\\node-pre-gyp" "install" "--fallback-to-build" "--update-binary"
+24 error node-pre-gyp ERR! cwd C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\canvas
+24 error node-pre-gyp ERR! node -v v22.14.0
+24 error node-pre-gyp ERR! node-pre-gyp -v v1.0.11
+24 error node-pre-gyp ERR! not ok
+25 silly unfinished npm timer build 1776521055141
+26 silly unfinished npm timer build:deps 1776521055141
+27 silly unfinished npm timer build:run:install 1776521055142
+28 silly unfinished npm timer build:run:install:node_modules/canvas 1776521055142
+29 verbose cwd C:\Users\lxy\Desktop\work\pdf\pdf
+30 verbose os Windows_NT 10.0.26200
+31 verbose node v22.14.0
+32 verbose npm  v10.9.2
+33 verbose exit 1
+34 verbose code 1
+35 error A complete log of this run can be found in: C:\Users\lxy\Desktop\work\pdf\pdf\npm-cache\_logs\2026-04-18T14_04_14_459Z-debug-0.log
