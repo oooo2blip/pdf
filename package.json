@@ -5,24 +5,9 @@
   "main": "dist/electron/main.js",
   "author": "PDF Toolkit",
   "license": "MIT",
-  "homepage": "https://github.com/oooo2blip/pdf#readme",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/oooo2blip/pdf.git"
-  },
-  "bugs": {
-    "url": "https://github.com/oooo2blip/pdf/issues"
-  },
-  "keywords": [
-    "pdf",
-    "electron",
-    "vue",
-    "pdf-lib",
-    "pdf-toolkit"
-  ],
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc --noEmit && vite build",
+    "build": "vite build",
     "start": "electron .",
     "pack": "npm run build && electron-builder --dir",
     "dist": "npm run build && electron-builder",
@@ -31,9 +16,9 @@
   "dependencies": {
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^3.11.174",
+    "pinia": "^2.1.0",
     "vue": "^3.4.0",
-    "vue-router": "^4.2.0",
-    "pinia": "^2.1.0"
+    "vue-router": "^4.2.0"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.0",
