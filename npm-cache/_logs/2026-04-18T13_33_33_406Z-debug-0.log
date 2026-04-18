@@ -1,0 +1,796 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\lxy\Desktop\work\pdf\pdf\.npmrc
+5 silly config load:file:C:\Users\lxy\.npmrc
+6 silly config load:file:C:\Users\lxy\Desktop\work\pdf\pdf\etc\npmrc
+7 verbose title npm install pinia
+8 verbose argv "install" "pinia"
+9 verbose logfile logs-max:10 dir:C:\Users\lxy\Desktop\work\pdf\pdf\npm-cache\_logs\2026-04-18T13_33_33_406Z-
+10 verbose logfile C:\Users\lxy\Desktop\work\pdf\pdf\npm-cache\_logs\2026-04-18T13_33_33_406Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+14 silly idealTree buildDeps
+15 silly fetch manifest pinia@*
+16 silly packumentCache full:https://registry.npmjs.org/pinia cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/pinia 1414ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/pinia set size:undefined disposed:false
+19 silly fetch manifest typescript@>=4.5.0
+20 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/typescript 1567ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/typescript set size:undefined disposed:false
+23 silly fetch manifest vue@^3.5.32
+24 silly packumentCache full:https://registry.npmjs.org/vue cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/vue 639ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/vue set size:undefined disposed:false
+27 silly placeDep ROOT pinia@3.0.4 OK for: pdf-toolkit@1.0.0 want: *
+28 silly fetch manifest @vue/devtools-api@^7.7.7
+29 silly packumentCache full:https://registry.npmjs.org/@vue%2fdevtools-api cache-miss
+30 http fetch GET 200 https://registry.npmjs.org/@vue%2fdevtools-api 314ms (cache miss)
+31 silly packumentCache full:https://registry.npmjs.org/@vue%2fdevtools-api set size:undefined disposed:false
+32 silly placeDep ROOT @vue/devtools-api@7.7.9 OK for: pinia@3.0.4 want: ^7.7.7
+33 silly fetch manifest @vue/devtools-kit@^7.7.9
+34 silly packumentCache full:https://registry.npmjs.org/@vue%2fdevtools-kit cache-miss
+35 http fetch GET 200 https://registry.npmjs.org/@vue%2fdevtools-kit 326ms (cache miss)
+36 silly packumentCache full:https://registry.npmjs.org/@vue%2fdevtools-kit set size:undefined disposed:false
+37 silly placeDep ROOT @vue/devtools-kit@7.7.9 OK for: @vue/devtools-api@7.7.9 want: ^7.7.9
+38 silly fetch manifest mitt@^3.0.1
+39 silly packumentCache full:https://registry.npmjs.org/mitt cache-miss
+40 silly fetch manifest birpc@^2.3.0
+41 silly packumentCache full:https://registry.npmjs.org/birpc cache-miss
+42 silly fetch manifest hookable@^5.5.3
+43 silly packumentCache full:https://registry.npmjs.org/hookable cache-miss
+44 silly fetch manifest superjson@^2.2.2
+45 silly packumentCache full:https://registry.npmjs.org/superjson cache-miss
+46 silly fetch manifest speakingurl@^14.0.1
+47 silly packumentCache full:https://registry.npmjs.org/speakingurl cache-miss
+48 silly fetch manifest perfect-debounce@^1.0.0
+49 silly packumentCache full:https://registry.npmjs.org/perfect-debounce cache-miss
+50 silly fetch manifest @vue/devtools-shared@^7.7.9
+51 silly packumentCache full:https://registry.npmjs.org/@vue%2fdevtools-shared cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/mitt 303ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/mitt set size:undefined disposed:false
+54 http fetch GET 200 https://registry.npmjs.org/birpc 1068ms (cache miss)
+55 silly packumentCache full:https://registry.npmjs.org/birpc set size:undefined disposed:false
+56 http fetch GET 200 https://registry.npmjs.org/speakingurl 1082ms (cache miss)
+57 silly packumentCache full:https://registry.npmjs.org/speakingurl set size:undefined disposed:false
+58 http fetch GET 200 https://registry.npmjs.org/hookable 1263ms (cache miss)
+59 silly packumentCache full:https://registry.npmjs.org/hookable set size:undefined disposed:false
+60 http fetch GET 200 https://registry.npmjs.org/perfect-debounce 1266ms (cache miss)
+61 silly packumentCache full:https://registry.npmjs.org/perfect-debounce set size:undefined disposed:false
+62 http fetch GET 200 https://registry.npmjs.org/superjson 1584ms (cache miss)
+63 silly packumentCache full:https://registry.npmjs.org/superjson set size:undefined disposed:false
+64 http fetch GET 200 https://registry.npmjs.org/@vue%2fdevtools-shared 1646ms (cache miss)
+65 silly packumentCache full:https://registry.npmjs.org/@vue%2fdevtools-shared set size:undefined disposed:false
+66 silly placeDep ROOT @vue/devtools-shared@7.7.9 OK for: @vue/devtools-kit@7.7.9 want: ^7.7.9
+67 silly placeDep ROOT birpc@2.9.0 OK for: @vue/devtools-kit@7.7.9 want: ^2.3.0
+68 silly placeDep ROOT hookable@5.5.3 OK for: @vue/devtools-kit@7.7.9 want: ^5.5.3
+69 silly placeDep ROOT mitt@3.0.1 OK for: @vue/devtools-kit@7.7.9 want: ^3.0.1
+70 silly placeDep ROOT perfect-debounce@1.0.0 OK for: @vue/devtools-kit@7.7.9 want: ^1.0.0
+71 silly placeDep ROOT speakingurl@14.0.1 OK for: @vue/devtools-kit@7.7.9 want: ^14.0.1
+72 silly placeDep ROOT superjson@2.2.6 OK for: @vue/devtools-kit@7.7.9 want: ^2.2.2
+73 silly fetch manifest rfdc@^1.4.1
+74 silly packumentCache full:https://registry.npmjs.org/rfdc cache-miss
+75 silly fetch manifest copy-anything@^4
+76 silly packumentCache full:https://registry.npmjs.org/copy-anything cache-miss
+77 http fetch GET 200 https://registry.npmjs.org/rfdc 279ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/rfdc set size:undefined disposed:false
+79 http fetch GET 200 https://registry.npmjs.org/copy-anything 310ms (cache miss)
+80 silly packumentCache full:https://registry.npmjs.org/copy-anything set size:undefined disposed:false
+81 silly placeDep ROOT rfdc@1.4.1 OK for: @vue/devtools-shared@7.7.9 want: ^1.4.1
+82 silly placeDep ROOT copy-anything@4.0.5 OK for: superjson@2.2.6 want: ^4
+83 silly fetch manifest is-what@^5.2.0
+84 silly packumentCache full:https://registry.npmjs.org/is-what cache-miss
+85 http fetch GET 200 https://registry.npmjs.org/is-what 542ms (cache miss)
+86 silly packumentCache full:https://registry.npmjs.org/is-what set size:undefined disposed:false
+87 silly placeDep ROOT is-what@5.5.0 OK for: copy-anything@4.0.5 want: ^5.2.0
+88 silly reify moves {}
+89 silly audit bulk request {
+89 silly audit   'pdf-toolkit': [ '1.0.0' ],
+89 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+89 silly audit   '@babel/helper-validator-identifier': [ '7.28.5' ],
+89 silly audit   '@babel/parser': [ '7.29.2' ],
+89 silly audit   '@babel/types': [ '7.29.0' ],
+89 silly audit   '@electron/get': [ '2.0.3' ],
+89 silly audit   '@esbuild/aix-ppc64': [ '0.21.5' ],
+89 silly audit   '@esbuild/android-arm': [ '0.21.5' ],
+89 silly audit   '@esbuild/android-arm64': [ '0.21.5' ],
+89 silly audit   '@esbuild/android-x64': [ '0.21.5' ],
+89 silly audit   '@esbuild/darwin-arm64': [ '0.21.5' ],
+89 silly audit   '@esbuild/darwin-x64': [ '0.21.5' ],
+89 silly audit   '@esbuild/freebsd-arm64': [ '0.21.5' ],
+89 silly audit   '@esbuild/freebsd-x64': [ '0.21.5' ],
+89 silly audit   '@esbuild/linux-arm': [ '0.21.5' ],
+89 silly audit   '@esbuild/linux-arm64': [ '0.21.5' ],
+89 silly audit   '@esbuild/linux-ia32': [ '0.21.5' ],
+89 silly audit   '@esbuild/linux-loong64': [ '0.21.5' ],
+89 silly audit   '@esbuild/linux-mips64el': [ '0.21.5' ],
+89 silly audit   '@esbuild/linux-ppc64': [ '0.21.5' ],
+89 silly audit   '@esbuild/linux-riscv64': [ '0.21.5' ],
+89 silly audit   '@esbuild/linux-s390x': [ '0.21.5' ],
+89 silly audit   '@esbuild/linux-x64': [ '0.21.5' ],
+89 silly audit   '@esbuild/netbsd-x64': [ '0.21.5' ],
+89 silly audit   '@esbuild/openbsd-x64': [ '0.21.5' ],
+89 silly audit   '@esbuild/sunos-x64': [ '0.21.5' ],
+89 silly audit   '@esbuild/win32-arm64': [ '0.21.5' ],
+89 silly audit   '@esbuild/win32-ia32': [ '0.21.5' ],
+89 silly audit   '@esbuild/win32-x64': [ '0.21.5' ],
+89 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+89 silly audit   '@pdf-lib/standard-fonts': [ '1.0.0' ],
+89 silly audit   '@pdf-lib/upng': [ '1.0.1' ],
+89 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-android-arm64': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-darwin-arm64': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-darwin-x64': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-freebsd-x64': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-openbsd-x64': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.60.1' ],
+89 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.60.1' ],
+89 silly audit   '@sindresorhus/is': [ '4.6.0' ],
+89 silly audit   '@szmarczak/http-timer': [ '4.0.6' ],
+89 silly audit   '@types/cacheable-request': [ '6.0.3' ],
+89 silly audit   '@types/estree': [ '1.0.8' ],
+89 silly audit   '@types/http-cache-semantics': [ '4.2.0' ],
+89 silly audit   '@types/keyv': [ '3.1.4' ],
+89 silly audit   '@types/node': [ '24.12.2', '20.19.39' ],
+89 silly audit   '@types/responselike': [ '1.0.3' ],
+89 silly audit   '@types/yauzl': [ '2.10.3' ],
+89 silly audit   '@vitejs/plugin-vue': [ '5.2.4' ],
+89 silly audit   '@vue/compiler-core': [ '3.5.32' ],
+89 silly audit   '@vue/compiler-dom': [ '3.5.32' ],
+89 silly audit   '@vue/compiler-sfc': [ '3.5.32' ],
+89 silly audit   '@vue/compiler-ssr': [ '3.5.32' ],
+89 silly audit   '@vue/reactivity': [ '3.5.32' ],
+89 silly audit   '@vue/runtime-core': [ '3.5.32' ],
+89 silly audit   '@vue/runtime-dom': [ '3.5.32' ],
+89 silly audit   '@vue/server-renderer': [ '3.5.32' ],
+89 silly audit   '@vue/shared': [ '3.5.32' ],
+89 silly audit   boolean: [ '3.2.0' ],
+89 silly audit   'buffer-crc32': [ '0.2.13' ],
+89 silly audit   'cacheable-lookup': [ '5.0.4' ],
+89 silly audit   'cacheable-request': [ '7.0.4' ],
+89 silly audit   'clone-response': [ '1.0.3' ],
+89 silly audit   csstype: [ '3.2.3' ],
+89 silly audit   debug: [ '4.4.3' ],
+89 silly audit   'decompress-response': [ '6.0.0' ],
+89 silly audit   'mimic-response': [ '3.1.0', '1.0.1' ],
+89 silly audit   'defer-to-connect': [ '2.0.1' ],
+89 silly audit   'define-data-property': [ '1.1.4' ],
+89 silly audit   'define-properties': [ '1.2.1' ],
+89 silly audit   'detect-libc': [ '2.1.2' ],
+89 silly audit   'detect-node': [ '2.1.0' ],
+89 silly audit   electron: [ '30.5.1' ],
+89 silly audit   'undici-types': [ '6.21.0', '7.16.0' ],
+89 silly audit   'end-of-stream': [ '1.4.5' ],
+89 silly audit   entities: [ '7.0.1' ],
+89 silly audit   'env-paths': [ '2.2.1' ],
+89 silly audit   'es-define-property': [ '1.0.1' ],
+89 silly audit   'es-errors': [ '1.3.0' ],
+89 silly audit   'es6-error': [ '4.1.1' ],
+89 silly audit   esbuild: [ '0.21.5' ],
+89 silly audit   'escape-string-regexp': [ '4.0.0' ],
+89 silly audit   'estree-walker': [ '2.0.2' ],
+89 silly audit   'extract-zip': [ '2.0.1' ],
+89 silly audit   'fd-slicer': [ '1.1.0' ],
+89 silly audit   'fs-extra': [ '8.1.0' ],
+89 silly audit   fsevents: [ '2.3.3' ],
+89 silly audit   'get-stream': [ '5.2.0' ],
+89 silly audit   'global-agent': [ '3.0.0' ],
+89 silly audit   semver: [ '7.7.4', '6.3.1' ],
+89 silly audit   globalthis: [ '1.0.4' ],
+89 silly audit   gopd: [ '1.2.0' ],
+89 silly audit   got: [ '11.8.6' ],
+89 silly audit   'graceful-fs': [ '4.2.11' ],
+89 silly audit   'has-property-descriptors': [ '1.0.2' ],
+89 silly audit   'http-cache-semantics': [ '4.2.0' ],
+89 silly audit   'http2-wrapper': [ '1.0.3' ],
+89 silly audit   'json-buffer': [ '3.0.1' ],
+89 silly audit   'json-stringify-safe': [ '5.0.1' ],
+89 silly audit   jsonfile: [ '4.0.0' ],
+89 silly audit   keyv: [ '4.5.4' ],
+89 silly audit   lightningcss: [ '1.32.0' ],
+89 silly audit   'lightningcss-android-arm64': [ '1.32.0' ],
+89 silly audit   'lightningcss-darwin-arm64': [ '1.32.0' ],
+89 silly audit   'lightningcss-darwin-x64': [ '1.32.0' ],
+89 silly audit   'lightningcss-freebsd-x64': [ '1.32.0' ],
+89 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.32.0' ],
+89 silly audit   'lightningcss-linux-arm64-gnu': [ '1.32.0' ],
+89 silly audit   'lightningcss-linux-arm64-musl': [ '1.32.0' ],
+89 silly audit   'lightningcss-linux-x64-gnu': [ '1.32.0' ],
+89 silly audit   'lightningcss-linux-x64-musl': [ '1.32.0' ],
+89 silly audit   'lightningcss-win32-arm64-msvc': [ '1.32.0' ],
+89 silly audit   'lightningcss-win32-x64-msvc': [ '1.32.0' ],
+89 silly audit   'lowercase-keys': [ '2.0.0' ],
+89 silly audit   'magic-string': [ '0.30.21' ],
+89 silly audit   matcher: [ '3.0.0' ],
+89 silly audit   ms: [ '2.1.3' ],
+89 silly audit   nanoid: [ '3.3.11' ],
+89 silly audit   'normalize-url': [ '6.1.0' ],
+89 silly audit   'object-keys': [ '1.1.1' ],
+89 silly audit   once: [ '1.4.0' ],
+89 silly audit   'p-cancelable': [ '2.1.1' ],
+89 silly audit   pako: [ '1.0.11' ],
+89 silly audit   'pdf-lib': [ '1.17.1' ],
+89 silly audit   pend: [ '1.2.0' ],
+89 silly audit   picocolors: [ '1.1.1' ],
+89 silly audit   postcss: [ '8.5.10' ],
+89 silly audit   progress: [ '2.0.3' ],
+89 silly audit   pump: [ '3.0.4' ],
+89 silly audit   'quick-lru': [ '5.1.1' ],
+89 silly audit   'resolve-alpn': [ '1.2.1' ],
+89 silly audit   responselike: [ '2.0.1' ],
+89 silly audit   roarr: [ '2.15.4' ],
+89 silly audit   rollup: [ '4.60.1' ],
+89 silly audit   'semver-compare': [ '1.0.0' ],
+89 silly audit   'serialize-error': [ '7.0.1' ],
+89 silly audit   'source-map-js': [ '1.2.1' ],
+89 silly audit   'sprintf-js': [ '1.1.3' ],
+89 silly audit   sumchecker: [ '3.0.1' ],
+89 silly audit   tslib: [ '1.14.1' ],
+89 silly audit   'type-fest': [ '0.13.1' ],
+89 silly audit   universalify: [ '0.1.2' ],
+89 silly audit   vite: [ '5.4.21' ],
+89 silly audit   vue: [ '3.5.32' ],
+89 silly audit   wrappy: [ '1.0.2' ],
+89 silly audit   yauzl: [ '2.10.0' ],
+89 silly audit   pinia: [ '3.0.4' ],
+89 silly audit   '@vue/devtools-api': [ '7.7.9' ],
+89 silly audit   '@vue/devtools-kit': [ '7.7.9' ],
+89 silly audit   '@vue/devtools-shared': [ '7.7.9' ],
+89 silly audit   birpc: [ '2.9.0' ],
+89 silly audit   hookable: [ '5.5.3' ],
+89 silly audit   mitt: [ '3.0.1' ],
+89 silly audit   'perfect-debounce': [ '1.0.0' ],
+89 silly audit   speakingurl: [ '14.0.1' ],
+89 silly audit   superjson: [ '2.2.6' ],
+89 silly audit   rfdc: [ '1.4.1' ],
+89 silly audit   'copy-anything': [ '4.0.5' ],
+89 silly audit   'is-what': [ '5.5.0' ]
+89 silly audit }
+90 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\lightningcss-win32-arm64-msvc
+91 silly reify mark deleted [
+91 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\lightningcss-win32-arm64-msvc'
+91 silly reify ]
+92 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\lightningcss-linux-x64-musl
+93 silly reify mark deleted [
+93 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\lightningcss-linux-x64-musl'
+93 silly reify ]
+94 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\lightningcss-linux-x64-gnu
+95 silly reify mark deleted [
+95 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\lightningcss-linux-x64-gnu'
+95 silly reify ]
+96 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\lightningcss-linux-arm64-musl
+97 silly reify mark deleted [
+97 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\lightningcss-linux-arm64-musl'
+97 silly reify ]
+98 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\lightningcss-linux-arm64-gnu
+99 silly reify mark deleted [
+99 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\lightningcss-linux-arm64-gnu'
+99 silly reify ]
+100 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\lightningcss-linux-arm-gnueabihf
+101 silly reify mark deleted [
+101 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\lightningcss-linux-arm-gnueabihf'
+101 silly reify ]
+102 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\lightningcss-freebsd-x64
+103 silly reify mark deleted [
+103 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\lightningcss-freebsd-x64'
+103 silly reify ]
+104 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\lightningcss-darwin-x64
+105 silly reify mark deleted [
+105 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\lightningcss-darwin-x64'
+105 silly reify ]
+106 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\lightningcss-darwin-arm64
+107 silly reify mark deleted [
+107 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\lightningcss-darwin-arm64'
+107 silly reify ]
+108 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\lightningcss-android-arm64
+109 silly reify mark deleted [
+109 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\lightningcss-android-arm64'
+109 silly reify ]
+110 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\fsevents
+111 silly reify mark deleted [ 'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\fsevents' ]
+112 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-win32-ia32-msvc
+113 silly reify mark deleted [
+113 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+113 silly reify ]
+114 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-win32-arm64-msvc
+115 silly reify mark deleted [
+115 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+115 silly reify ]
+116 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-openharmony-arm64
+117 silly reify mark deleted [
+117 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-openharmony-arm64'
+117 silly reify ]
+118 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-openbsd-x64
+119 silly reify mark deleted [
+119 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-openbsd-x64'
+119 silly reify ]
+120 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-x64-musl
+121 silly reify mark deleted [
+121 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-x64-musl'
+121 silly reify ]
+122 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-x64-gnu
+123 silly reify mark deleted [
+123 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+123 silly reify ]
+124 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-s390x-gnu
+125 silly reify mark deleted [
+125 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+125 silly reify ]
+126 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-riscv64-musl
+127 silly reify mark deleted [
+127 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+127 silly reify ]
+128 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-riscv64-gnu
+129 silly reify mark deleted [
+129 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+129 silly reify ]
+130 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-ppc64-musl
+131 silly reify mark deleted [
+131 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+131 silly reify ]
+132 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-ppc64-gnu
+133 silly reify mark deleted [
+133 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+133 silly reify ]
+134 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-loong64-musl
+135 silly reify mark deleted [
+135 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+135 silly reify ]
+136 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-loong64-gnu
+137 silly reify mark deleted [
+137 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+137 silly reify ]
+138 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-arm64-musl
+139 silly reify mark deleted [
+139 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+139 silly reify ]
+140 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-arm64-gnu
+141 silly reify mark deleted [
+141 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+141 silly reify ]
+142 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-arm-musleabihf
+143 silly reify mark deleted [
+143 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+143 silly reify ]
+144 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-linux-arm-gnueabihf
+145 silly reify mark deleted [
+145 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+145 silly reify ]
+146 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-freebsd-x64
+147 silly reify mark deleted [
+147 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-freebsd-x64'
+147 silly reify ]
+148 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-freebsd-arm64
+149 silly reify mark deleted [
+149 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-freebsd-arm64'
+149 silly reify ]
+150 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-darwin-x64
+151 silly reify mark deleted [
+151 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-darwin-x64'
+151 silly reify ]
+152 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-darwin-arm64
+153 silly reify mark deleted [
+153 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-darwin-arm64'
+153 silly reify ]
+154 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-android-arm64
+155 silly reify mark deleted [
+155 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-android-arm64'
+155 silly reify ]
+156 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@rollup\rollup-android-arm-eabi
+157 silly reify mark deleted [
+157 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@rollup\\rollup-android-arm-eabi'
+157 silly reify ]
+158 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\win32-ia32
+159 silly reify mark deleted [
+159 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\win32-ia32'
+159 silly reify ]
+160 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\win32-arm64
+161 silly reify mark deleted [
+161 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\win32-arm64'
+161 silly reify ]
+162 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\sunos-x64
+163 silly reify mark deleted [
+163 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\sunos-x64'
+163 silly reify ]
+164 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\openbsd-x64
+165 silly reify mark deleted [
+165 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\openbsd-x64'
+165 silly reify ]
+166 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\netbsd-x64
+167 silly reify mark deleted [
+167 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\netbsd-x64'
+167 silly reify ]
+168 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\linux-x64
+169 silly reify mark deleted [
+169 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\linux-x64'
+169 silly reify ]
+170 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\linux-s390x
+171 silly reify mark deleted [
+171 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\linux-s390x'
+171 silly reify ]
+172 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\linux-riscv64
+173 silly reify mark deleted [
+173 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\linux-riscv64'
+173 silly reify ]
+174 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\linux-ppc64
+175 silly reify mark deleted [
+175 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\linux-ppc64'
+175 silly reify ]
+176 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\linux-mips64el
+177 silly reify mark deleted [
+177 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\linux-mips64el'
+177 silly reify ]
+178 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\linux-loong64
+179 silly reify mark deleted [
+179 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\linux-loong64'
+179 silly reify ]
+180 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\linux-ia32
+181 silly reify mark deleted [
+181 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\linux-ia32'
+181 silly reify ]
+182 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\linux-arm64
+183 silly reify mark deleted [
+183 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\linux-arm64'
+183 silly reify ]
+184 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\linux-arm
+185 silly reify mark deleted [
+185 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\linux-arm'
+185 silly reify ]
+186 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\freebsd-x64
+187 silly reify mark deleted [
+187 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\freebsd-x64'
+187 silly reify ]
+188 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\freebsd-arm64
+189 silly reify mark deleted [
+189 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\freebsd-arm64'
+189 silly reify ]
+190 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\darwin-x64
+191 silly reify mark deleted [
+191 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\darwin-x64'
+191 silly reify ]
+192 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\darwin-arm64
+193 silly reify mark deleted [
+193 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\darwin-arm64'
+193 silly reify ]
+194 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\android-x64
+195 silly reify mark deleted [
+195 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\android-x64'
+195 silly reify ]
+196 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\android-arm64
+197 silly reify mark deleted [
+197 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\android-arm64'
+197 silly reify ]
+198 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\android-arm
+199 silly reify mark deleted [
+199 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\android-arm'
+199 silly reify ]
+200 verbose reify failed optional dependency C:\Users\lxy\Desktop\work\pdf\pdf\node_modules\@esbuild\aix-ppc64
+201 silly reify mark deleted [
+201 silly reify   'C:\\Users\\lxy\\Desktop\\work\\pdf\\pdf\\node_modules\\@esbuild\\aix-ppc64'
+201 silly reify ]
+202 http cache is-what@https://registry.npmjs.org/is-what/-/is-what-5.5.0.tgz 0ms (cache hit)
+203 http cache copy-anything@https://registry.npmjs.org/copy-anything/-/copy-anything-4.0.5.tgz 0ms (cache hit)
+204 http cache rfdc@https://registry.npmjs.org/rfdc/-/rfdc-1.4.1.tgz 0ms (cache hit)
+205 http cache speakingurl@https://registry.npmjs.org/speakingurl/-/speakingurl-14.0.1.tgz 0ms (cache hit)
+206 http cache perfect-debounce@https://registry.npmjs.org/perfect-debounce/-/perfect-debounce-1.0.0.tgz 0ms (cache hit)
+207 http cache @vue/devtools-shared@https://registry.npmjs.org/@vue/devtools-shared/-/devtools-shared-7.7.9.tgz 0ms (cache hit)
+208 http cache superjson@https://registry.npmjs.org/superjson/-/superjson-2.2.6.tgz 0ms (cache hit)
+209 http cache @vue/devtools-kit@https://registry.npmjs.org/@vue/devtools-kit/-/devtools-kit-7.7.9.tgz 0ms (cache hit)
+210 http cache @vue/devtools-api@https://registry.npmjs.org/@vue/devtools-api/-/devtools-api-7.7.9.tgz 0ms (cache hit)
+211 http cache hookable@https://registry.npmjs.org/hookable/-/hookable-5.5.3.tgz 0ms (cache hit)
+212 http cache mitt@https://registry.npmjs.org/mitt/-/mitt-3.0.1.tgz 0ms (cache hit)
+213 silly tarball no local data for is-what@https://registry.npmjs.org/is-what/-/is-what-5.5.0.tgz. Extracting by manifest.
+214 silly tarball no local data for copy-anything@https://registry.npmjs.org/copy-anything/-/copy-anything-4.0.5.tgz. Extracting by manifest.
+215 http cache birpc@https://registry.npmjs.org/birpc/-/birpc-2.9.0.tgz 0ms (cache hit)
+216 silly tarball no local data for rfdc@https://registry.npmjs.org/rfdc/-/rfdc-1.4.1.tgz. Extracting by manifest.
+217 silly tarball no local data for speakingurl@https://registry.npmjs.org/speakingurl/-/speakingurl-14.0.1.tgz. Extracting by manifest.
+218 silly tarball no local data for perfect-debounce@https://registry.npmjs.org/perfect-debounce/-/perfect-debounce-1.0.0.tgz. Extracting by manifest.
+219 silly tarball no local data for @vue/devtools-shared@https://registry.npmjs.org/@vue/devtools-shared/-/devtools-shared-7.7.9.tgz. Extracting by manifest.
+220 silly tarball no local data for superjson@https://registry.npmjs.org/superjson/-/superjson-2.2.6.tgz. Extracting by manifest.
+221 silly tarball no local data for @vue/devtools-kit@https://registry.npmjs.org/@vue/devtools-kit/-/devtools-kit-7.7.9.tgz. Extracting by manifest.
+222 silly tarball no local data for @vue/devtools-api@https://registry.npmjs.org/@vue/devtools-api/-/devtools-api-7.7.9.tgz. Extracting by manifest.
+223 silly tarball no local data for hookable@https://registry.npmjs.org/hookable/-/hookable-5.5.3.tgz. Extracting by manifest.
+224 http cache pinia@https://registry.npmjs.org/pinia/-/pinia-3.0.4.tgz 0ms (cache hit)
+225 silly tarball no local data for mitt@https://registry.npmjs.org/mitt/-/mitt-3.0.1.tgz. Extracting by manifest.
+226 silly tarball no local data for birpc@https://registry.npmjs.org/birpc/-/birpc-2.9.0.tgz. Extracting by manifest.
+227 silly tarball no local data for pinia@https://registry.npmjs.org/pinia/-/pinia-3.0.4.tgz. Extracting by manifest.
+228 http fetch GET 200 https://registry.npmjs.org/perfect-debounce/-/perfect-debounce-1.0.0.tgz 296ms (cache miss)
+229 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 331ms
+230 silly audit report {
+230 silly audit report   electron: [
+230 silly audit report     {
+230 silly audit report       id: 1107272,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-vmqv-hx8q-j7mg',
+230 silly audit report       title: 'Electron has ASAR Integrity Bypass via resource modification',
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<35.7.5',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116041,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-5rqw-r77c-jp79',
+230 silly audit report       title: 'Electron: AppleScript injection in app.moveToApplicationsFolder on macOS',
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116045,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-xj5x-m3f3-5x3h',
+230 silly audit report       title: 'Electron: Service worker can spoof executeJavaScript IPC replies',
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116049,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-r5p7-gp4j-qhrx',
+230 silly audit report       title: 'Electron: Incorrect origin passed to permission request handler for iframe requests',
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116053,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-3c8v-cfp5-9885',
+230 silly audit report       title: 'Electron: Out-of-bounds read in second-instance IPC on macOS and Linux',
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116057,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-xwr5-m59h-vwqr',
+230 silly audit report       title: 'Electron: nodeIntegrationInWorker not correctly scoped in shared renderer processes',
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116060,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-532v-xpq5-8h95',
+230 silly audit report       title: 'Electron: Use-after-free in offscreen child window paint callback',
+230 silly audit report       severity: 'high',
+230 silly audit report       vulnerable_versions: '<39.8.1',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116064,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-mwmh-mq4g-g6gr',
+230 silly audit report       title: 'Electron: Registry key path injection in app.setAsDefaultProtocolClient on Windows',
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116068,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-9w97-2464-8783',
+230 silly audit report       title: 'Electron: Use-after-free in download save dialog callback',
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116072,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-8337-3p73-46f4',
+230 silly audit report       title: 'Electron: Use-after-free in WebContents fullscreen, pointer-lock, and keyboard-lock permission callbacks',
+230 silly audit report       severity: 'high',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116076,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-jjp3-mq3x-295m',
+230 silly audit report       title: 'Electron: Use-after-free in PowerMonitor on Windows and macOS',
+230 silly audit report       severity: 'high',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116080,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-9wfr-w7mm-pc7f',
+230 silly audit report       title: 'Electron: Renderer command-line switch injection via undocumented commandLineSwitches webPreference',
+230 silly audit report       severity: 'high',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116084,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-jfqx-fxh3-c62j',
+230 silly audit report       title: 'Electron: Unquoted executable path in app.setLoginItemSettings on Windows',
+230 silly audit report       severity: 'low',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116088,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-4p4r-m79c-wq3v',
+230 silly audit report       title: 'Electron: HTTP Response Header Injection in custom protocol handlers and webRequest',
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116092,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-9899-m83m-qhpj',
+230 silly audit report       title: 'Electron: USB device selection not validated against filtered device list',
+230 silly audit report       severity: 'low',
+230 silly audit report       vulnerable_versions: '<38.8.6',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116259,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-f37v-82c4-4x64',
+230 silly audit report       title: 'Electron: Crash in clipboard.readImage() on malformed clipboard image data',
+230 silly audit report       severity: 'low',
+230 silly audit report       vulnerable_versions: '<39.8.5',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     },
+230 silly audit report     {
+230 silly audit report       id: 1116320,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-f3pv-wv63-48x8',
+230 silly audit report       title: "Electron: Named window.open targets not scoped to the opener's browsing context",
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<39.8.5',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     }
+230 silly audit report   ],
+230 silly audit report   esbuild: [
+230 silly audit report     {
+230 silly audit report       id: 1102341,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-67mh-4wv8-2f99',
+230 silly audit report       title: 'esbuild enables any website to send any requests to the development server and read the response',
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<=0.24.2',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     }
+230 silly audit report   ],
+230 silly audit report   vite: [
+230 silly audit report     {
+230 silly audit report       id: 1116229,
+230 silly audit report       url: 'https://github.com/advisories/GHSA-4w7w-66w2-5vf9',
+230 silly audit report       title: 'Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling',
+230 silly audit report       severity: 'moderate',
+230 silly audit report       vulnerable_versions: '<=6.4.1',
+230 silly audit report       cwe: [Array],
+230 silly audit report       cvss: [Object]
+230 silly audit report     }
+230 silly audit report   ]
+230 silly audit report }
+231 silly packumentCache corgi:https://registry.npmjs.org/electron cache-miss
+232 silly packumentCache corgi:https://registry.npmjs.org/esbuild cache-miss
+233 silly packumentCache corgi:https://registry.npmjs.org/vite cache-miss
+234 http fetch GET 200 https://registry.npmjs.org/copy-anything/-/copy-anything-4.0.5.tgz 315ms (cache miss)
+235 http fetch GET 200 https://registry.npmjs.org/rfdc/-/rfdc-1.4.1.tgz 317ms (cache miss)
+236 http fetch GET 200 https://registry.npmjs.org/@vue/devtools-shared/-/devtools-shared-7.7.9.tgz 338ms (cache miss)
+237 http fetch GET 200 https://registry.npmjs.org/speakingurl/-/speakingurl-14.0.1.tgz 381ms (cache miss)
+238 http fetch GET 200 https://registry.npmjs.org/is-what/-/is-what-5.5.0.tgz 415ms (cache miss)
+239 http fetch GET 200 https://registry.npmjs.org/mitt/-/mitt-3.0.1.tgz 1050ms (cache miss)
+240 http fetch GET 200 https://registry.npmjs.org/esbuild 919ms (cache miss)
+241 silly packumentCache corgi:https://registry.npmjs.org/esbuild set size:undefined disposed:false
+242 http fetch GET 200 https://registry.npmjs.org/vite 995ms (cache miss)
+243 silly packumentCache corgi:https://registry.npmjs.org/vite set size:undefined disposed:false
+244 http fetch GET 200 https://registry.npmjs.org/@vue/devtools-api/-/devtools-api-7.7.9.tgz 1340ms (cache miss)
+245 http fetch GET 200 https://registry.npmjs.org/birpc/-/birpc-2.9.0.tgz 1348ms (cache miss)
+246 http fetch GET 200 https://registry.npmjs.org/hookable/-/hookable-5.5.3.tgz 1358ms (cache miss)
+247 http fetch GET 200 https://registry.npmjs.org/electron 1249ms (cache miss)
+248 silly packumentCache corgi:https://registry.npmjs.org/electron set size:undefined disposed:false
+249 http fetch GET 200 https://registry.npmjs.org/pinia/-/pinia-3.0.4.tgz 2326ms (cache miss)
+250 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-vue cache-miss
+251 http fetch GET 200 https://registry.npmjs.org/@vue/devtools-kit/-/devtools-kit-7.7.9.tgz 2494ms (cache miss)
+252 http fetch GET 200 https://registry.npmjs.org/superjson/-/superjson-2.2.6.tgz 2508ms (cache miss)
+253 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fplugin-vue 375ms (cache miss)
+254 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-vue set size:undefined disposed:false
+255 silly ADD node_modules/is-what
+256 silly ADD node_modules/copy-anything
+257 silly ADD node_modules/rfdc
+258 silly ADD node_modules/superjson
+259 silly ADD node_modules/speakingurl
+260 silly ADD node_modules/perfect-debounce
+261 silly ADD node_modules/mitt
+262 silly ADD node_modules/hookable
+263 silly ADD node_modules/birpc
+264 silly ADD node_modules/@vue/devtools-shared
+265 silly ADD node_modules/@vue/devtools-kit
+266 silly ADD node_modules/@vue/devtools-api
+267 silly ADD node_modules/pinia
+268 silly ADD
+269 silly ADD
+270 silly ADD
+271 silly ADD
+272 silly ADD
+273 silly ADD
+274 silly ADD
+275 silly ADD
+276 silly ADD
+277 silly ADD
+278 silly ADD
+279 silly ADD
+280 silly ADD
+281 silly ADD
+282 silly ADD
+283 silly ADD
+284 silly ADD
+285 silly ADD
+286 silly ADD
+287 silly ADD
+288 silly ADD
+289 silly ADD
+290 silly ADD
+291 silly ADD
+292 silly ADD
+293 silly ADD
+294 silly ADD
+295 silly ADD
+296 silly ADD
+297 silly ADD
+298 silly ADD
+299 silly ADD
+300 silly ADD
+301 silly ADD
+302 silly ADD
+303 silly ADD
+304 silly ADD
+305 silly ADD
+306 silly ADD
+307 silly ADD
+308 silly ADD
+309 silly ADD
+310 silly ADD
+311 silly ADD
+312 silly ADD
+313 silly ADD
+314 silly ADD
+315 silly ADD
+316 silly ADD
+317 silly ADD
+318 silly ADD
+319 silly ADD
+320 silly ADD
+321 silly ADD
+322 silly ADD
+323 silly ADD
+324 verbose cwd C:\Users\lxy\Desktop\work\pdf\pdf
+325 verbose os Windows_NT 10.0.26200
+326 verbose node v22.14.0
+327 verbose npm  v10.9.2
+328 verbose exit 0
+329 info ok

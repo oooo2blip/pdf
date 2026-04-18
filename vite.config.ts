@@ -17,7 +17,7 @@ export default defineConfig({
           build: {
             outDir: 'dist/electron',
             rollupOptions: {
-              external: ['electron', 'pdf-lib', 'sharp', 'path', 'fs', 'child_process']
+              external: ['electron', 'pdf-lib', 'pdfjs-dist', 'path', 'fs', 'os']
             }
           }
         }
